@@ -1,0 +1,5 @@
+{"agent_id": "dc67e4d1-0c1d-4066-9d1c-071b8655b0f3", "created_at": 1796595078, "input_tokens": 3768894, "message_id": "39308144-cc4e-4cc5-801f-da960a481cdf", "model": "ipnext/avocado-5.16-v1", "output_tokens": 22942}
+{"agent_id": "28005b98-88ea-4d84-95ca-095e3e9dba49", "created_at": 1796595022, "input_tokens": 162946, "message_id": "17bca468-2092-6b0d-57f6-c42705e9fc68", "model": "ipnext/avocado-5.17-v2", "output_tokens": 82}
+{"agent_id": "28005b98-88ea-4d84-95ca-095e3e9dba49", "created_at": 1796594925, "input_tokens": 483681, "message_id": "f16d9143-bb02-b373-cdb1-143de159d4ec", "model": "ipnext/avocado-5.17-v2", "output_tokens": 979}
+{"agent_id": "28005b98-88ea-4d84-95ca-095e3e9dba49", "created_at": 1796594819, "input_tokens": 158786, "message_id": "eadc317c-8c73-2bab-9324-7865ddaa1552", "model": "ipnext/avocado-5.17-v2", "output_tokens": 326}
+{"agent_id": "28005b98-88ea-4d84-95ca-095e3e9dba49", "created_at": 1796594435, "input_tokens": 3256101, "message_id": "9b0c7a1c-a4ee-4273-94e5-38769589a00a", "model": "ipnext/avocado-5.17-v2", "output_tokens": 26778}
